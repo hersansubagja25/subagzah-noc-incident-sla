@@ -2,6 +2,20 @@
 
 A Network Operations Center (NOC) Incident Management and Service Level Agreement (SLA) Monitoring System built with Python, Flask, SQLAlchemy, and JavaScript.
 
+## Dashboard Preview
+
+### Network Operations Dashboard
+
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Incident Details
+
+![Incident Details](screenshots/incident-detail.png)
+
+### Incident Activity Timeline
+
+![Incident Activity Timeline](screenshots/incident-timeline.png)
+
 ## Features
 
 - Incident creation, updating, and deletion.

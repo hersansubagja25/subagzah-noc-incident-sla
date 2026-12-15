@@ -614,3 +614,42 @@ body {
     color: #8993a4;
     font-size: 11px;
 }
+
+/* ========================================
+   SUBAGZAH - DARK INCIDENT TABLE
+======================================== */
+
+.custom-table {
+    --bs-table-bg: #151922;
+    --bs-table-color: #d7dce4;
+    --bs-table-border-color: #2b3442;
+    --bs-table-hover-bg: #202733;
+    --bs-table-hover-color: #ffffff;
+}
+
+.custom-table thead th {
+    background-color: #10141b !important;
+    color: #aab4c3 !important;
+    border-color: #2b3442 !important;
+}
+
+.custom-table tbody td {
+    background-color: #151922 !important;
+    color: #d7dce4 !important;
+    border-color: #2b3442 !important;
+}
+
+.custom-table tbody tr:hover td {
+    background-color: #202733 !important;
+    transition: background-color 0.2s ease;
+}
+
+/* Ticket number */
+.custom-table tbody td a {
+    color: #ff7900;
+}
+
+/* Keep action buttons visible */
+.custom-table .btn {
+    white-space: nowrap;
+}
